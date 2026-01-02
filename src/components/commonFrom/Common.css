@@ -1,0 +1,315 @@
+/* Headers de formulario */
+.form-header {
+  text-align: center;
+  margin-bottom: 32px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--medium-gray);
+}
+
+.form-title {
+  font-size: 2rem;
+  font-weight: 800;
+  margin-bottom: 8px;
+  font-family: var(--font-mono);
+}
+
+.form-subtitle {
+  font-size: 1.1rem;
+  color: var(--text-muted);
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* Formulario futurista */
+.container-form-flex form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 24px;
+  width: 100%;
+  padding: 32px;
+  background: var(--charcoal);
+  border-radius: 20px;
+  border: 1px solid var(--medium-gray);
+  position: relative;
+  overflow: hidden;
+}
+
+.container-form-flex form::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: var(--purple-gradient);
+}
+
+.container-form-item {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* Inputs futuristas */
+.futuristic-input {
+  position: relative;
+}
+
+.futuristic-input .MuiTextField-root {
+  width: 100%;
+}
+
+.futuristic-input .MuiInputBase-root {
+  background: var(--dark-gray);
+  border: 1px solid var(--medium-gray);
+  border-radius: 12px;
+  color: var(--text-white);
+  font-size: 16px;
+  padding: 16px 20px;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.futuristic-input .MuiInputBase-root::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(139, 92, 246, 0.1),
+    transparent
+  );
+  transition: left 0.5s ease;
+}
+
+.futuristic-input .MuiInputBase-root:hover::before {
+  left: 100%;
+}
+
+.futuristic-input .MuiInputBase-root:hover {
+  border-color: var(--primary-purple);
+  box-shadow: 0 0 20px rgba(139, 92, 246, 0.2);
+}
+
+.futuristic-input .MuiInputBase-root.Mui-focused {
+  border-color: var(--primary-purple);
+  box-shadow: var(--purple-shadow);
+}
+
+.futuristic-input .MuiInputBase-input {
+  color: var(--text-white);
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.futuristic-input .MuiInputBase-input::placeholder {
+  color: var(--text-muted);
+  opacity: 0.7;
+}
+
+.futuristic-input .MuiInputLabel-root {
+  color: var(--text-muted);
+  font-weight: 600;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.futuristic-input .MuiInputLabel-root.Mui-focused {
+  color: var(--primary-purple);
+}
+
+/* Select futurista */
+.futuristic-select .MuiFormControl-root {
+  width: 100%;
+}
+
+.futuristic-select .MuiInputBase-root {
+  background: var(--dark-gray);
+  border: 1px solid var(--medium-gray);
+  border-radius: 12px;
+  color: var(--text-white);
+  font-size: 16px;
+  padding: 16px 20px;
+  transition: all 0.3s ease;
+}
+
+.futuristic-select .MuiInputBase-root:hover {
+  border-color: var(--primary-purple);
+  box-shadow: 0 0 20px rgba(139, 92, 246, 0.2);
+}
+
+.futuristic-select .MuiInputBase-root.Mui-focused {
+  border-color: var(--primary-purple);
+  box-shadow: var(--purple-shadow);
+}
+
+.futuristic-select .MuiSelect-select {
+  color: var(--text-white);
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.futuristic-select .MuiInputLabel-root {
+  color: var(--text-muted);
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.futuristic-select .MuiInputLabel-root.Mui-focused {
+  color: var(--primary-purple);
+}
+
+/* Checkbox futurista */
+.futuristic-checkbox .MuiFormControlLabel-root {
+  margin: 0;
+  padding: 12px 16px;
+  background: var(--dark-gray);
+  border: 1px solid var(--medium-gray);
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+
+.futuristic-checkbox .MuiFormControlLabel-root:hover {
+  background: var(--glass-bg);
+  border-color: var(--primary-purple);
+}
+
+.futuristic-checkbox .MuiCheckbox-root {
+  color: var(--text-muted);
+  transition: all 0.3s ease;
+}
+
+.futuristic-checkbox .MuiCheckbox-root:hover {
+  color: var(--primary-purple);
+}
+
+.futuristic-checkbox .MuiCheckbox-root.Mui-checked {
+  color: var(--primary-purple);
+}
+
+.futuristic-checkbox .MuiFormControlLabel-label {
+  color: var(--text-white);
+  font-weight: 500;
+  font-size: 16px;
+}
+
+/* Autocomplete futurista */
+.futuristic-autocomplete .MuiAutocomplete-root {
+  width: 100%;
+}
+
+.futuristic-autocomplete .MuiInputBase-root {
+  background: var(--dark-gray);
+  border: 1px solid var(--medium-gray);
+  border-radius: 12px;
+  color: var(--text-white);
+  font-size: 16px;
+  padding: 16px 20px;
+  transition: all 0.3s ease;
+}
+
+.futuristic-autocomplete .MuiInputBase-root:hover {
+  border-color: var(--primary-purple);
+  box-shadow: 0 0 20px rgba(139, 92, 246, 0.2);
+}
+
+.futuristic-autocomplete .MuiInputBase-root.Mui-focused {
+  border-color: var(--primary-purple);
+  box-shadow: var(--purple-shadow);
+}
+
+.futuristic-autocomplete .MuiInputBase-input {
+  color: var(--text-white);
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.futuristic-autocomplete .MuiInputLabel-root {
+  color: var(--text-muted);
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.futuristic-autocomplete .MuiInputLabel-root.Mui-focused {
+  color: var(--primary-purple);
+}
+
+/* Botón de envío futurista */
+.futuristic-submit-btn {
+  grid-column: 1 / -1;
+  display: flex;
+  justify-content: center;
+  margin-top: 24px;
+}
+
+.futuristic-submit-btn .MuiButton-root {
+  background: var(--purple-gradient);
+  color: var(--text-white);
+  border: none;
+  border-radius: 16px;
+  padding: 16px 48px;
+  font-size: 16px;
+  font-weight: 700;
+  text-transform: none;
+  box-shadow: var(--purple-shadow);
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.futuristic-submit-btn .MuiButton-root::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.2),
+    transparent
+  );
+  transition: left 0.6s ease;
+}
+
+.futuristic-submit-btn .MuiButton-root:hover::before {
+  left: 100%;
+}
+
+.futuristic-submit-btn .MuiButton-root:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--purple-shadow-lg);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .container-form-flex form {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 24px;
+  }
+
+  .futuristic-submit-btn .MuiButton-root {
+    padding: 14px 32px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .container-form-flex form {
+    padding: 20px;
+  }
+
+  .futuristic-input .MuiInputBase-root,
+  .futuristic-select .MuiInputBase-root,
+  .futuristic-autocomplete .MuiInputBase-root {
+    padding: 14px 16px;
+    font-size: 14px;
+  }
+}

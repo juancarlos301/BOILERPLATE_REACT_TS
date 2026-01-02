@@ -1,0 +1,1 @@
+export {MainLayaout} from './mainLayaout'
